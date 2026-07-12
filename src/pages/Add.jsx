@@ -46,7 +46,7 @@ const Add = ({ setExpense }) => {
                 ];
 
                 exists = true; // ✅ allowed with let
-                console.log("After adding new:", exists);
+                // console.log("After adding new:", exists);
                 return updated;
             }
     });

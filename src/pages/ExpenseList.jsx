@@ -11,13 +11,13 @@ const ExpenseList = ({ expense, setExpense }) => {
   let expenses = JSON.parse(localStorage.getItem("expense")) || [];
 
  expenses = expenses.map(category => {
-  console.log("category:", category.name);
+//   console.log("category:", category.name);
   const filteredItems = category.items.filter(item => {
-    console.log("Comparing:", item.id, "with", obj.id);
+    // console.log("Comparing:", item.id, "with", obj.id);
     return String(item.id) !== String(obj.id);
   });
-  console.log("Before:", category.items);
-  console.log("After:", filteredItems);
+//   console.log("Before:", category.items);
+//   console.log("After:", filteredItems);
   return { ...category, items: filteredItems };
 });
 
